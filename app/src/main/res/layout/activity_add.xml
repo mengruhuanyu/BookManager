@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 书名输入框 (截图里没显示全，我补上了) -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="书名"
+        android:layout_marginBottom="16dp"
+        android:inputType="text" />
+
+    <!-- 作者输入框 (截图中间部分) -->
+    <EditText
+        android:id="@+id/etAuthor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="作者"
+        android:layout_marginBottom="16dp"
+        android:inputType="text" />
+
+    <!-- 年份输入框 (截图下半部分) -->
+    <EditText
+        android:id="@+id/etYear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="出版年份"
+        android:inputType="number"
+        android:layout_marginBottom="24dp" />
+
+    <!-- 保存按钮 (截图底部，ID 是 btnAdd) -->
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存书籍" />
+
+</LinearLayout>
